@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RS Online Services | Digital Service Center, Shamshabad</title>
+    <meta name="description"
+        content="Professional digital services in Shamshabad, Hyderabad. Internet access, document printing, Govt schemes, banking and more at RS Online Services.">
+
+    <!-- Tailwind & Animation Frameworks -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: {
+                            DEFAULT: '#0056b3',
+                            light: '#007bff',
+                            dark: '#003d80'
+                        },
+                        accent: '#28a745',
+                    },
+                    animation: {
+                        'float': 'float 3s ease-in-out infinite',
+                        'morph': 'morph 8s ease-in-out infinite',
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0)' },
+                            '50%': { transform: 'translateY(-15px)' },
+                        },
+                        morph: {
+                            '0%, 100%': { borderRadius: '60% 40% 30% 70% / 60% 30% 70% 40%' },
+                            '50%': { borderRadius: '30% 60% 70% 40% / 50% 60% 30% 60%' },
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
+
+    <link rel="stylesheet" href="index.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <link rel="icon"
+        href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>⚡</text></svg>">
+</head>
+
+<body>
+
+    <header
+        class="fixed top-0 w-full z-[1000] backdrop-blur-md bg-white/80 border-b border-white/20 py-4 px-[5%] flex justify-between items-center transition-all duration-300">
+        <a href="#"
+            class="logo flex items-center gap-2.5 text-xl font-bold text-primary group transition-all duration-300">
+            <i data-lucide="zap" class="w-8 h-8 group-hover:animate-bounce"></i>
+            <span class="group-hover:tracking-wider transition-all duration-300">RS Online Services</span>
+        </a>
+
+        <!-- Desktop Nav -->
+        <nav class="hidden lg:block">
+            <ul class="flex gap-8 list-none">
+                <li><a href="#services"
+                        class="font-medium hover:text-primary transition-colors duration-300">Services</a></li>
+                <li><a href="#about" class="font-medium hover:text-primary transition-colors duration-300">About</a>
+                </li>
+                <li><a href="#contact" class="font-medium hover:text-primary transition-colors duration-300">Contact</a>
+                </li>
+            </ul>
+        </nav>
+
+        <div class="flex items-center gap-4">
+            <a href="https://wa.me/918897942556"
+                class="hidden sm:inline-flex bg-primary text-white py-2.5 px-6 rounded-full font-semibold items-center gap-2 hover:bg-primary-dark hover:-translate-y-1 hover:shadow-lg transition-all duration-300"
+                target="_blank">
+                <i data-lucide="message-square"></i>
+                WhatsApp
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button id="menuToggle" class="lg:hidden p-2 text-slate-800 hover:text-primary transition-colors">
+                <i data-lucide="menu" id="menuIcon"></i>
+            </button>
+        </div>
+
+        <!-- Mobile Nav Dropdown -->
+        <div id="mobileMenu"
+            class="absolute top-full left-0 w-full bg-white border-b border-slate-100 py-6 px-10 flex flex-col gap-4 shadow-xl translate-y-[-150%] transition-transform duration-500 lg:hidden">
+            <a href="#services" class="mobile-link text-lg font-bold text-slate-800 hover:text-primary">Services</a>
+            <a href="#about" class="mobile-link text-lg font-bold text-slate-800 hover:text-primary">About</a>
+            <a href="#contact" class="mobile-link text-lg font-bold text-slate-800 hover:text-primary">Contact</a>
+            <hr class="border-slate-100 my-2">
+            <a href="https://wa.me/918897942556"
+                class="bg-primary text-white py-3 px-6 rounded-full font-bold text-center flex items-center justify-center gap-2">
+                <i data-lucide="message-square"></i>
+                WhatsApp Us
+            </a>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero min-h-screen flex items-center justify-center pt-20 relative overflow-hidden">
+            <!-- Animated Background Blob -->
+            <div class="absolute -top-24 -left-24 w-96 h-96 bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
+            <div
+                class="absolute -bottom-24 -right-24 w-96 h-96 bg-primary/20 rounded-full blur-3xl animate-pulse delay-1000">
+            </div>
+
+            <div
+                class="hero-content bg-white/80 backdrop-blur-xl p-10 md:p-16 rounded-[40px] border border-white/40 max-w-4xl shadow-2xl animate__animated animate__zoomIn relative z-10 mx-5 text-center">
+                <div
+                    class="status-badge inline-flex items-center gap-2 bg-white px-4 py-1.5 rounded-full text-sm font-bold text-accent shadow-md mb-6">
+                    <span class="dot w-2 h-2 bg-accent rounded-full animate-ping"></span>
+                    Open Now
+                </div>
+                <h1
+                    class="text-4xl md:text-7xl font-extrabold mb-6 leading-tight tracking-tight text-slate-900 shadow-sm">
+                    Your Digital Hub in <span
+                        class="bg-gradient-to-r from-primary to-primary-light bg-clip-text text-transparent">Shamshabad</span>
+                </h1>
+                <p class="text-lg md:text-xl text-slate-600 mb-10 max-w-2xl mx-auto leading-relaxed font-medium">
+                    Empowering the Mamidpally community with high-speed internet, govt. schemes, and seamless digital
+                    solutions since 2018.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 justify-center">
+                    <a href="#services"
+                        class="bg-primary text-white py-4 px-10 rounded-full font-bold inline-flex items-center gap-3 hover:bg-primary-dark hover:scale-105 hover:shadow-xl transition-all duration-300 shadow-md">
+                        Explore Our Services
+                        <i data-lucide="arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="about py-24 px-[5%] bg-white">
+            <div class="about-grid grid grid-cols-1 lg:grid-cols-2 gap-16 items-center">
+                <div class="about-image relative group animate-on-scroll">
+                    <div
+                        class="absolute -inset-4 bg-primary/20 rounded-[30px] blur-2xl group-hover:bg-primary/30 transition-all duration-500">
+                    </div>
+                    <img src="services.png" alt="Digital Services Collage"
+                        class="w-full h-auto rounded-[24px] shadow-2xl relative z-10 transition-transform duration-500 group-hover:scale-[1.02]">
+                </div>
+                <div class="about-text animate-on-scroll">
+                    <span
+                        class="subtitle inline-block text-primary font-bold uppercase tracking-[3px] text-sm mb-4 border-b-2 border-primary/20 pb-1">Trusted
+                        Since 2018</span>
+                    <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6 leading-tight">Comprehensive Digital
+                        Solutions at Your Fingertips</h2>
+                    <p class="text-slate-600 text-lg mb-10 leading-relaxed font-medium">RS Online Services is
+                        Shamshabad's premier destination for all things digital. From high-speed internet access to
+                        critical government documentation, we bridge the gap between technology and the community.</p>
+                    <div class="stats grid grid-cols-3 gap-6">
+                        <div
+                            class="stat-item p-4 bg-slate-50 rounded-2xl border border-slate-100 transition-all hover:bg-white hover:shadow-lg hover:-translate-y-1">
+                            <h3 class="text-3xl font-bold text-primary mb-1">5+</h3>
+                            <p class="text-slate-500 text-sm font-semibold uppercase tracking-wider">Years</p>
+                        </div>
+                        <div
+                            class="stat-item p-4 bg-slate-50 rounded-2xl border border-slate-100 transition-all hover:bg-white hover:shadow-lg hover:-translate-y-1">
+                            <h3 class="text-3xl font-bold text-primary mb-1">10K+</h3>
+                            <p class="text-slate-500 text-sm font-semibold uppercase tracking-wider">Clients</p>
+                        </div>
+                        <div
+                            class="stat-item p-4 bg-slate-50 rounded-2xl border border-slate-100 transition-all hover:bg-white hover:shadow-lg hover:-translate-y-1">
+                            <h3 class="text-3xl font-bold text-primary mb-1">50+</h3>
+                            <p class="text-slate-500 text-sm font-semibold uppercase tracking-wider">Govt Hub</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="services" class="services py-24 px-[5%] bg-slate-50 relative">
+            <div class="section-header text-center mb-16 animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-4 drop-shadow-sm leading-tight">Our Premium
+                    Services</h2>
+                <div class="w-24 h-1.5 bg-primary rounded-full mx-auto mb-6"></div>
+                <p class="text-slate-600 max-w-2xl mx-auto text-lg font-medium italic">"Fast, reliable, and accessible
+                    digital solutions for every need."</p>
+            </div>
+
+            <div class="services-grid grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Each card with Tailwind hover animations -->
+                <div
+                    class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="wifi" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">High-Speed Internet</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">Dedicated workstations for browsing, admissions,
+                        and more.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 100ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="printer" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Printing & Scanning</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">Bulk printing, high-resolution scanning, and
+                        photo
+                        copies.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 200ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="file-text" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Govt. Schemes</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">Applications for PAN, Voter ID, Mee-Seva, and
+                        State
+                        benefits.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 300ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="banknote" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Bill Payments</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">All Electricity, Water, Municipal bills, and
+                        Phone
+                        recharges.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 150ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="graduation-cap" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Online Admissions</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">College registrations, job applications, and fee
+                        payments.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 250ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="plane" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Travel Booking</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">IRCTC Train tickets, Flights, and APSRTC Bus
+                        reservations.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 350ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="credit-card" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Banking Services</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">Aadhaar-enabled withdrawals (AEPS), Money
+                        transfers, and Mini ATM.</p>
+                </div>
+
+                <div class="service-card group bg-white p-8 rounded-3xl border border-slate-100 hover:border-primary-light shadow-xl shadow-slate-200/50 hover:shadow-2xl hover:-translate-y-4 transition-all duration-500 cursor-default animate-on-scroll"
+                    style="animation-delay: 450ms;">
+                    <div
+                        class="w-16 h-16 bg-blue-50 text-primary rounded-2xl flex items-center justify-center mb-6 group-hover:bg-primary group-hover:text-white group-hover:rotate-[360deg] transition-all duration-700">
+                        <i data-lucide="shield-check" class="w-8 h-8"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3 text-slate-800">Digital Documentation</h3>
+                    <p class="text-slate-500 line-relaxed font-medium">Passport applications, Caste/Income certificates,
+                        and digital IDs.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact"
+            class="contact-container py-24 px-[5%] grid grid-cols-1 lg:grid-cols-2 gap-12 items-start bg-white">
+            <div class="contact-info animate-on-scroll">
+                <h2 class="text-4xl md:text-5xl font-bold text-slate-900 mb-6 drop-shadow-sm leading-tight">Visit Us
+                    Today</h2>
+                <p class="text-slate-600 text-lg mb-10 leading-relaxed font-medium">Located in the heart of Mamidpally,
+                    we are your neighborhood's most trusted digital service center.</p>
+
+                <div class="space-y-6 mb-10">
+                    <div
+                        class="contact-item flex items-center gap-5 p-4 rounded-2xl border border-slate-50 hover:bg-slate-50 transition-colors">
+                        <div
+                            class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="map-pin"></i>
+                        </div>
+                        <span class="text-slate-700 font-medium leading-tight">Mahathi Vidyalaya School Road,
+                            Shamshabad, Mamidpally, Hyderabad, Telangana 500005</span>
+                    </div>
+                    <div
+                        class="contact-item flex items-center gap-5 p-4 rounded-2xl border border-slate-50 hover:bg-slate-50 transition-colors">
+                        <div
+                            class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="phone"></i>
+                        </div>
+                        <span class="text-slate-700 font-medium">+91 8897942556 (Call for inquiries)</span>
+                    </div>
+                    <div
+                        class="contact-item flex items-center gap-5 p-4 rounded-2xl border border-slate-50 hover:bg-slate-50 transition-colors">
+                        <div
+                            class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="clock"></i>
+                        </div>
+                        <span class="text-slate-700 font-medium">Mon - Sat: 9:00 AM - 9:00 PM <br> <span
+                                class="text-primary-dark font-bold">Sunday: 10:00 AM - 6:00 PM</span></span>
+                    </div>
+                    <div
+                        class="contact-item flex items-center gap-5 p-4 rounded-2xl border border-slate-50 hover:bg-slate-50 transition-colors">
+                        <div
+                            class="w-12 h-12 bg-primary/10 text-primary rounded-xl flex items-center justify-center shrink-0">
+                            <i data-lucide="mail"></i>
+                        </div>
+                        <span class="text-slate-700 font-medium">rsonline.shamshabad@gmail.com</span>
+                    </div>
+                </div>
+
+                <a href="tel:918897942556"
+                    class="bg-primary text-white py-4 px-10 rounded-full font-bold inline-flex items-center gap-3 hover:bg-primary-dark hover:scale-105 hover:shadow-xl transition-all duration-300 shadow-md">
+                    <i data-lucide="phone-call"></i>
+                    Call Us Now
+                </a>
+            </div>
+
+            <div
+                class="map-container h-[550px] rounded-[40px] overflow-hidden shadow-2xl border-4 border-white animate-on-scroll relative group">
+                <div
+                    class="absolute inset-0 bg-primary/5 pointer-events-none group-hover:bg-transparent transition-colors duration-500">
+                </div>
+                <iframe
+                    src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3810!2d78.4516886!3d17.2468826!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcbbdf47cf91709%3A0x73035d8030d7d950!2sRS%20Online%20Services!5e0!3m2!1sen!2sin!4v1741074747000!5m2!1sen!2sin"
+                    class="w-full h-full border-none grayscale-[20%] hover:grayscale-0 transition-all duration-700"
+                    allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-slate-900 text-white py-16 px-[5%] text-center">
+        <div class="footer-content mb-8">
+            <h2 class="logo flex justify-center items-center gap-3 text-2xl font-bold mb-4">
+                <i data-lucide="zap" class="text-primary-light"></i>
+                RS Online Services
+            </h2>
+            <p class="text-slate-400 max-w-lg mx-auto leading-relaxed">Your Trust, Our Priority. Providing quality
+                digital services since 2018. Your neighborhood’s gateway to the digital world.</p>
+        </div>
+        <div class="copyright pt-8 border-t border-slate-800 text-slate-500 text-sm">
+            &copy; 2024 RS Online Services. All rights reserved. <br>
+            Designed with <i data-lucide="heart" class="inline w-4 h-4 text-rose-500 animate-pulse"></i> for the
+            Mamidpally Community.
+        </div>
+    </footer>
+
+    <button id="backToTop"
+        class="back-to-top fixed bottom-8 right-8 bg-primary text-white w-14 h-14 rounded-full flex items-center justify-center shadow-2xl hover:bg-primary-dark hover:-translate-y-2 transition-all duration-300 z-[999] opacity-0 invisible active:opacity-100">
+        <i data-lucide="arrow-up"></i>
+    </button>
+
+    <script src="index.js"></script>
+    <script>
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
